@@ -4114,7 +4114,7 @@ function shouldDelayTouchPreviewAction(element, event) {
  * Queried once on first use, reused on every resize
  */
 const timelineElementCache = {
-	archiveWrapper: null,
+	timelineContainer: null,
 	timelineContentSection: null,
 	timelineWrapper: null,
 	timeline: null
@@ -4127,30 +4127,32 @@ const timelineElementCache = {
  */
 function positionTimeline() {
 	// Lazy initialisation with caching
-	timelineElementCache.archiveWrapper ??= document.querySelector('.modal-archive__timeline');
+	timelineElementCache.timelineContainer ??= document.querySelector(
+		'#horizontal-timeline-wrapper'
+	);
 	timelineElementCache.timelineContentSection ??= document.querySelector(
 		'.modal-archive__timeline-grid [data-timeline-section]'
 	);
 	timelineElementCache.timelineWrapper ??= document.querySelector('#horizontal-timeline');
 
 	if (
-		!timelineElementCache.archiveWrapper ||
+		!timelineElementCache.timelineContainer ||
 		!timelineElementCache.timelineContentSection ||
 		!timelineElementCache.timelineWrapper
 	)
 		return;
 
-	const archiveWrapperRect = timelineElementCache.archiveWrapper.getBoundingClientRect();
+	const timelineContainerRect = timelineElementCache.timelineContainer.getBoundingClientRect();
 	const timelineContentSectionRect =
 		timelineElementCache.timelineContentSection.getBoundingClientRect();
 
 	timelineElementCache.timelineWrapper.style.setProperty(
 		'left',
-		`${timelineContentSectionRect.left - archiveWrapperRect.left}px`
+		`${timelineContentSectionRect.left - timelineContainerRect.left}px`
 	);
 	timelineElementCache.timelineWrapper.style.setProperty(
 		'right',
-		`${archiveWrapperRect.right - timelineContentSectionRect.right}px`
+		`${timelineContainerRect.right - timelineContentSectionRect.right}px`
 	);
 
 	afterPaint(() => {

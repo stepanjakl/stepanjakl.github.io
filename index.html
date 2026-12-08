@@ -1170,7 +1170,29 @@
 								</button>
 							</div>
 							<!-- Modal body / Timeline content -->
-							<div class="hyphens-auto modal__body">
+							<div class="hyphens-auto modal__body modal-archive__body">
+								<section
+									class="modal-archive__current-focus"
+									aria-labelledby="current-focus-title">
+									<h2 id="current-focus-title">
+										<span>Current Focus</span>
+									</h2>
+									<p>
+										In the current period I have stayed active through maintenance, smaller technical work, portfolio development, and personal side projects while sharpening where
+										I want to take my experience next. The common thread is becoming clearer: I want to build useful systems with more ownership, stronger product context, and a
+										closer connection to real-world outcomes.
+									</p>
+									<p>
+										After years of working across platforms, dashboards, e-commerce flows, developer tooling, operational interfaces, and physical/digital prototypes, I am ready to
+										bring that range into a product or engineering role. I am especially interested in internal tools, workflow platforms, civic or public-service-adjacent
+										technology, health, housing, energy, infrastructure, and connected products. I’d like to automate repetitive steps in day-to-day operations and design
+										AI-assisted workflows that make it clear when someone needs to review a decision.
+									</p>
+									<p>
+										The right next team would value thoughtful engineering, good design, clear communication, and long-term maintainability. I want to stay hands-on while helping
+										shape products and services that make complex systems easier to understand, trust, and use.
+									</p>
+								</section>
 								<!-- Archive timeline -->
 								<div class="modal-archive__timeline">
 									<!-- Timeline section toggle controls -->
@@ -1211,7 +1233,7 @@
 											<h2
 												id="timeline-label-2026"
 												class="sr-only">
-												2026 current focus
+												2026 projects
 											</h2>
 											<div>
 												<label
@@ -1220,7 +1242,7 @@
 													role="button"
 													aria-expanded="true"
 													aria-controls="timeline-content-2026">
-													<span class="sr-only">Show or hide 2026 current focus</span>
+													<span class="sr-only">Show or hide 2026 projects</span>
 													<span aria-hidden="true">2026</span>
 												</label>
 												<div class="modal-archive__timeline-section-controls">
@@ -1244,34 +1266,9 @@
 												<hr />
 											</figure>
 											<div>
-												<h3>
-													<span class="next">Current Focus</span>
-												</h3>
-												<p>
-													In the current period I have stayed active through maintenance, smaller technical work, portfolio development, and personal side projects while
-													sharpening where I want to take my experience next. The common thread is becoming clearer: I want to build useful systems with more ownership,
-													stronger product context, and a closer connection to real-world outcomes.
-												</p>
-												<p>
-													After years of working across platforms, dashboards, e-commerce flows, developer tooling, operational interfaces, and physical/digital prototypes, I
-													am ready to bring that range into a product or engineering role. I am especially interested in internal tools, workflow platforms, civic or
-													public-service-adjacent technology, health, housing, energy, infrastructure, connected products, and practical AI-assisted workflows.
-												</p>
-												<p>
-													The right next team would value thoughtful engineering, good design, clear communication, and long-term maintainability. I want to stay hands-on
-													while helping shape products and services that make complex systems easier to understand, trust, and use.
-												</p>
-												<p>Below are two projects in progress, with screenshots and a few notes on what I’m building and why.</p>
-												<h4 id="safepoint-title">
+												<h3 id="safepoint-title">
 													<span class="wip">Safepoint</span>
-													<sup>NEW</sup>
-												</h4>
-												<div class="modal-profile__tags">
-													<ul>
-														<li><span>WIP</span></li>
-														<li><span>Independent project</span></li>
-													</ul>
-												</div>
+												</h3>
 												<div
 													data-carousel
 													class="carousel--project"
@@ -1356,6 +1353,21 @@
 														</ul>
 													</dd>
 												</dl>
+												<nav aria-label="Safepoint links">
+													<ul>
+														<li>
+															<span>Website:</span>
+														</li>
+														<li>
+															<a
+																href="https://safepoint.stepanjakl.com/"
+																target="_blank"
+																rel="noopener noreferrer">
+																<span>safepoint.stepanjakl.com</span>
+															</a>
+														</li>
+													</ul>
+												</nav>
 												<p>
 													Safepoint is an independent product and interface project focused on reviewing AI-proposed changes before they reach operational systems. I designed
 													and built the current promotion-release prototype around a clear review flow: what would change, which evidence supports it, and where a reviewer
@@ -1365,16 +1377,9 @@
 													The work combines a React and Next.js interface with TypeScript models, synthetic test data, and an evolving LLM and rule-checking workflow. The
 													emphasis is on making complex decisions understandable while keeping model suggestions, deterministic checks, and human approval separate.
 												</p>
-												<h4 id="street-reports-title">
+												<h3 id="street-reports-title">
 													<span class="wip">Street Reports</span>
-													<sup>NEW</sup>
-												</h4>
-												<div class="modal-profile__tags">
-													<ul>
-														<li><span>WIP</span></li>
-														<li><span>Independent project</span></li>
-													</ul>
-												</div>
+												</h3>
 												<div
 													data-carousel
 													class="carousel--project carousel--portrait"
@@ -1458,6 +1463,21 @@
 														</ul>
 													</dd>
 												</dl>
+												<nav aria-label="Street Reports links">
+													<ul>
+														<li>
+															<span>Demo:</span>
+														</li>
+														<li>
+															<a
+																href="https://appetize.io/app/xp6toz7oxrpntturym2h6r5htq"
+																target="_blank"
+																rel="noopener noreferrer">
+																<span>Try on Appetize</span>
+															</a>
+														</li>
+													</ul>
+												</nav>
 												<p>
 													Street Reports is a native iOS side project for exploring local civic issues using public FixMyStreet data. I designed and built a map-first SwiftUI
 													experience with clustered reports, location search, and detail sheets that bring photos, status, and location into one focused view.
